@@ -1,0 +1,22 @@
+{
+  "version": "v2.5",
+  "pdf": "archived files/2026-12-15/main_v2.5.pdf",
+  "pdf_sha256": "90486688de74174d6ce9ec459c7a343431812319ff42eb835dcb9b59dfe35073",
+  "initial_ots": "archived files/2026-12-15/initial/main_v2.5.pdf.ots",
+  "initial_ots_sha256": "cee1a39e1e5ec0d77d5192c72d388ac3d4ee31a769b01a68451de087e112e92c",
+  "anchored_ots": "archived files/2026-12-15/main_v2.5.pdf.ots",
+  "anchored_ots_sha256": "91e50aca04767fa1c337b2101b6816e4bc9b91d1b18f9b20a395e992fde12948",
+  "bitcoin": {
+    "height": 980656,
+    "block_hash": "00000000000000000000aa273aa7339b99d2e96a7cd655bd6227738b511437da",
+    "header_hex": "0000002024c0b012a34191269f81148dfb7c7f825df1326a3b1402000000000000000000c33b72e32e480238eba19fc106ae7f588d7ae616a2c455c4f5681242df4084851801256b09170217dd5d4ac3",
+    "merkle_root": "858440df421268f5c455c4a216e67a8d587fae06c19fa1eb3802482ee3723bc3",
+    "bits": "17021709",
+    "block_time_utc": "2026-12-18T09:47:04+00:00",
+    "verification_mode": "two_mainnet_explorers_plus_local_pow",
+    "sources": [
+      "https://blockstream.info/api",
+      "https://mempool.emzy.de/api"
+    ]
+  }
+}
